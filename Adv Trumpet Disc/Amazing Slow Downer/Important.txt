@@ -1,0 +1,23 @@
+Important Information!
+
+
+Please at least read the "Setting up" section in the on-line help
+before running Amazing Slow Downer! 
+
+Your CD ROM unit must be capable of reading digital audio (most 
+modern IDE devices will work, some older may not work).
+
+Amazing Slow Downer can read digital audio through native
+Windows NT and 2000 calls. This means an ASPI manager is no
+longer needed for digital reading under Windows NT and 2000.
+
+If you should encounter problems, there are two solutions to your problem:
+
+1. Login as administrator and the software will work without ASPI drivers.
+or
+2. Follow the instructions here to install the ASPI drivers:
+http://www.geocities.com/ragedwolf123/and.htm
+
+Still having problem?
+To send email to Roni Music, please go to:
+http://www.ronimusic.com/sendmail.htm
